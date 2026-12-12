@@ -1,5 +1,5 @@
 ---
-slug: titulo-de-la-receta
+slug: budin-de-pan
 uuid: 3a10d3d9-622b-475f-9502-8030e0df7c0f
 page_title: Budín de pan
 curated: false
